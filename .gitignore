@@ -1,7 +1,3 @@
-# --- Security ---
-# Ignore the live database config
-db.php
-
 # --- OS Files ---
 # Ignore macOS folder settings
 .DS_Store
